@@ -1,0 +1,1 @@
+ROOT ROCOS VIA MAGISK GO TO ISSUES IF YOU NEED TUT WORKING WUTH FORK https://github.com/leisurehuang/H700Android/
